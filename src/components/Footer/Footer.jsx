@@ -41,21 +41,37 @@ const Footer = () => {
         <div className="footer-media">
           <div className="media-container transition-media">
             <video
+              ref={(el) => {
+                if (el) {
+                  el.defaultMuted = true;
+                  el.muted = true;
+                  el.play().catch(() => {});
+                }
+              }}
               src="/images/iH1wVLZtOjfJFQCV8iUj7qFjOEc.mp4"
               autoPlay
               muted
               loop
               playsInline
+              webkit-playsinline="true"
               className="footer-video"
             />
           </div>
           <div className="media-container transition-media">
             <video
+              ref={(el) => {
+                if (el) {
+                  el.defaultMuted = true;
+                  el.muted = true;
+                  el.play().catch(() => {});
+                }
+              }}
               src="/images/iH1wVLZtOjfJFQCV8iUj7qFjOEc.mp4"
               autoPlay
               muted
               loop
               playsInline
+              webkit-playsinline="true"
               className="footer-video"
               style={{ transform: "scaleX(-1)" }} // Mirror one for variety as seen in reference
             />

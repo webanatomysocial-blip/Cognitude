@@ -19,12 +19,20 @@ const Hero = () => {
     <section className="hero" id="home">
       {/* Full-screen background video */}
       <video
+        ref={(el) => {
+          if (el) {
+            el.defaultMuted = true;
+            el.muted = true;
+            el.play().catch(() => {});
+          }
+        }}
         className="hero-video"
         src="/images/freepik_a-minimalist-abstract-light-wave-made-of-fine-glow_minimax_768p_16-9_24fps_28304 - Copy.mp4"
         autoPlay
         muted
         loop
         playsInline
+        webkit-playsinline="true"
       />
 
       {/* Content */}
